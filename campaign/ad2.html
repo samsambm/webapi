@@ -1,0 +1,62 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;font-family:Rubik,sans-serif;background:radial-gradient(circle at 15% 85%,#1d5a45 0,transparent 45%),#0e2a21;color:#f3f7ef;padding:64px 64px;overflow:hidden;position:relative}
+.pill{display:inline-block;border:2px solid #c6f36b;color:#c6f36b;border-radius:40px;padding:8px 24px;font-size:26px;font-weight:500}
+h1{font-size:104px;font-weight:900;line-height:1;margin-top:28px;letter-spacing:-1px}
+h1 em{font-style:normal;color:#c6f36b}
+.sub{font-size:34px;color:#b9cbbf;margin-top:24px;max-width:820px;line-height:1.35}
+.stage{position:relative;height:600px;margin-top:36px}
+.receipt{position:absolute;right:30px;top:20px;width:380px;background:#fffaf0;color:#2a2a2a;padding:30px 28px 40px;transform:rotate(5deg);box-shadow:0 24px 50px rgba(0,0,0,.45);font-size:24px;
+ -webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 14px) no-repeat,radial-gradient(circle 10px at 10px 100%,transparent 9px,#000 10px) bottom/20px 14px repeat-x}
+.receipt h3{text-align:center;font-size:30px;font-weight:900;margin-bottom:6px}
+.receipt .d{text-align:center;font-size:20px;color:#888;border-bottom:2px dashed #bbb;padding-bottom:12px;margin-bottom:12px}
+.li{display:flex;justify-content:space-between;padding:7px 0}
+.li span:last-child{direction:ltr;font-weight:500}
+.tot{border-top:2px dashed #bbb;margin-top:12px;padding-top:12px;font-weight:900;font-size:28px}
+.scan{position:absolute;right:20px;top:230px;width:400px;height:6px;background:#c6f36b;box-shadow:0 0 30px 8px rgba(198,243,107,.7);transform:rotate(5deg);border-radius:3px}
+.phone{position:absolute;left:20px;top:0;width:430px;height:600px;background:#f6f8f4;border-radius:56px;border:14px solid #050f0b;box-shadow:0 30px 60px rgba(0,0,0,.5);padding:52px 20px 20px;color:#1a2a22;overflow:hidden}
+.notch{position:absolute;top:14px;left:50%;transform:translateX(-50%);width:120px;height:26px;background:#050f0b;border-radius:14px}
+.me{background:#0e2a21;color:#fff;padding:12px 18px;border-radius:24px 24px 6px 24px;font-size:23px;font-weight:500;margin-inline-start:40px}
+.bot{background:#fff;padding:14px 18px;border-radius:24px 24px 24px 6px;font-size:22px;line-height:1.4;margin-top:12px;margin-inline-end:10px;box-shadow:0 4px 14px rgba(0,0,0,.07)}
+.bar{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:20px}
+.bar b{display:block;height:18px;border-radius:9px}
+.bar span:last-child{direction:ltr;font-weight:700;min-width:70px}
+.chip{display:inline-block;background:#e6f7c8;color:#2f6b10;border-radius:14px;padding:4px 12px;font-weight:700;font-size:21px}
+.arrow{position:absolute;left:468px;top:250px;font-size:70px;color:#c6f36b}
+.list{display:flex;gap:16px;margin-top:30px}
+.list div{flex:1;font-size:27px;font-weight:500;color:#dfe9e1}
+.list div::before{content:"✓ ";color:#c6f36b;font-weight:900}
+.cta{position:absolute;bottom:60px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center}
+.btn{background:#c6f36b;color:#0e2a21;font-size:38px;font-weight:900;padding:22px 44px;border-radius:60px}
+.url{font-size:36px;font-weight:700;direction:ltr}
+</style></head><body>
+<span class="pill">✦ AI לקבלות של הבית</span>
+<h1>הקבלה כבר יודעת.<br><em>אתם רק שואלים.</em></h1>
+<p class="sub">מצלמים את החשבונית מהסופר – ו-Neatrow הופכת אותה לתמונה ברורה של ההוצאות שלכם.</p>
+<div class="stage">
+ <div class="receipt"><h3>סופר השכונה</h3><div class="d">01/12/2026 · קופה 3</div>
+  <div class="li"><span>חלב 3% 1 ל׳</span><span>₪6.20</span></div>
+  <div class="li"><span>לחם מלא</span><span>₪12.90</span></div>
+  <div class="li"><span>ביצים L ×12</span><span>₪13.50</span></div>
+  <div class="li"><span>עגבניות 1.2 ק״ג</span><span>₪9.48</span></div>
+  <div class="li"><span>קפה טורקי</span><span>₪18.90</span></div>
+  <div class="li tot"><span>סה״כ</span><span>₪60.98</span></div></div>
+ <div class="scan"></div>
+ <div class="arrow">←</div>
+ <div class="phone"><div class="notch"></div>
+  <div class="me">על מה הוצאנו הכי הרבה?</div>
+  <div class="bot">הנה הקטגוריות המובילות שלך:
+   <div class="bar"><span style="width:90px">ירקות</span><b style="width:150px;background:#2f9e44"></b><span>₪412</span></div>
+   <div class="bar"><span style="width:90px">חלב</span><b style="width:110px;background:#66a80f"></b><span>₪298</span></div>
+   <div class="bar"><span style="width:90px">ניקיון</span><b style="width:70px;background:#a9e34b"></b><span>₪186</span></div>
+   <div style="margin-top:14px"><span class="chip">💡 הקפה זול יותר בסניף השני</span></div>
+  </div>
+  <div class="me" style="margin-top:14px">והחלב? התייקר?</div>
+  <div class="bot">באותו סניף עלה מ-₪5.90 ל-₪6.20 לליטר <span class="chip" style="background:#ffe8cc;color:#b35c00;direction:ltr;unicode-bidi:isolate">+5%</span></div>
+ </div>
+</div>
+<div class="list"><div>סריקה בשנייה</div><div>מגמות מחיר</div><div>עברית ואנגלית</div></div>
+<div class="cta"><span class="btn">נסו עכשיו</span><span class="url">neatrow.app</span></div>
+</body></html>
